@@ -1,3 +1,5 @@
+
+
 # AutoX.js 文档
 
 地址 : https://yiueil.github.io/autox-js/#/
@@ -14,5 +16,5 @@
 - clone 自己的仓库到本地
 - 使用 vscode 打开
 - 安装 `npm i docsify-cli -g`
-- 运行 `docsify serve .` (后面有个 点)
+- 进入仓库目录后运行 `docsify serve .` (后面有个 点)
 - 浏览器访问 `http://localhost:3000`
